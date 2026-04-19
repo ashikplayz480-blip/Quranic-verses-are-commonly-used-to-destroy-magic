@@ -1,0 +1,1 @@
+# Quranic-verses-are-commonly-used-to-destroy-magic
